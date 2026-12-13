@@ -1,0 +1,9 @@
+{
+  "name": "leftover-names",
+  "version": "1.0.0",
+  "description": "Find names that redaction rules miss, and let SubQ Savant write the missing rules from the whole corpus in one request.",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test", "demo": "node src/run.js", "verify": "node src/verify.js" }
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "payment-successor",
+    "pattern": "Obligă la plata sumei de 900 lei către (?<name>(?!SC\\b|Asociația|Asociaţia|Primăria|Primăriei|Casa|Banca|Tribunalul|Judecătoria|Curtea|Comuna|Comunei|Ministerul|Agenția|Direcția|Serviciul|Poliția|Parchetul|Universitatea|Spitalul)(?:\\p{Lu}[\\p{L}]+ \\p{Lu}[\\p{L}]+|\\p{Lu}[\\p{L}]+ \\p{Lu}\\.|\\p{Lu}[\\p{L}]+|\\p{Lu}\\.)), în calitate de",
+    "flags": ""
+  },
+  {
+    "id": "direct-case-party",
+    "pattern": "Admite cererea \\p{Ll}+ (?<name>(?!SC\\b|Asociația|Asociaţia|Primăria|Primăriei|Casa|Banca|Tribunalul|Judecătoria|Curtea|Comuna|Comunei|Ministerul|Agenția|Direcția|Serviciul|Poliția|Parchetul|Universitatea|Spitalul)(?:\\p{Lu}[\\p{L}]+ \\p{Lu}[\\p{L}]+|\\p{Lu}[\\p{L}]+ \\p{Lu}\\.|\\p{Lu}[\\p{L}]+|\\p{Lu}\\.))(?=\\.)",
+    "flags": ""
+  },
+  {
+    "id": "contestation-party-tardy",
+    "pattern": "Respinge contestaţia \\p{Ll}+ (?<name>(?!SC\\b|Asociația|Asociaţia|Primăria|Primăriei|Casa|Banca|Tribunalul|Judecătoria|Curtea|Comuna|Comunei|Ministerul|Agenția|Direcția|Serviciul|Poliția|Parchetul|Universitatea|Spitalul)(?:\\p{Lu}[\\p{L}]+ \\p{Lu}[\\p{L}]+|\\p{Lu}[\\p{L}]+ \\p{Lu}\\.|\\p{Lu}[\\p{L}]+|\\p{Lu}\\.)) ca tardivă",
+    "flags": ""
+  },
+  {
+    "id": "defense-in-name",
+    "pattern": "Respinge apărările formulate în numele \\p{Ll}+ (?<name>(?!SC\\b|Asociația|Asociaţia|Primăria|Primăriei|Casa|Banca|Tribunalul|Judecătoria|Curtea|Comuna|Comunei|Ministerul|Agenția|Direcția|Serviciul|Poliția|Parchetul|Universitatea|Spitalul)(?:\\p{Lu}[\\p{L}]+ \\p{Lu}[\\p{L}]+|\\p{Lu}[\\p{L}]+ \\p{Lu}\\.|\\p{Lu}[\\p{L}]+|\\p{Lu}\\.))(?=\\.)",
+    "flags": ""
+  },
+  {
+    "id": "position-party",
+    "pattern": "Ia act de poziţia \\p{Ll}+, (?<name>(?!SC\\b|Asociația|Asociaţia|Primăria|Primăriei|Casa|Banca|Tribunalul|Judecătoria|Curtea|Comuna|Comunei|Ministerul|Agenția|Direcția|Serviciul|Poliția|Parchetul|Universitatea|Spitalul)(?:\\p{Lu}[\\p{L}]+ \\p{Lu}[\\p{L}]+|\\p{Lu}[\\p{L}]+ \\p{Lu}\\.|\\p{Lu}[\\p{L}]+|\\p{Lu}\\.)), consemnată",
+    "flags": ""
+  },
+  {
+    "id": "no-opposition",
+    "pattern": "Ia act că (?<name>(?!SC\\b|Asociația|Asociaţia|Primăria|Primăriei|Casa|Banca|Tribunalul|Judecătoria|Curtea|Comuna|Comunei|Ministerul|Agenția|Direcția|Serviciul|Poliția|Parchetul|Universitatea|Spitalul)(?:\\p{Lu}[\\p{L}]+ \\p{Lu}[\\p{L}]+|\\p{Lu}[\\p{L}]+ \\p{Lu}\\.|\\p{Lu}[\\p{L}]+|\\p{Lu}\\.)) nu se opune",
+    "flags": ""
+  },
+  {
+    "id": "report-party",
+    "pattern": "Comunică raportul \\p{Ll}+ - (?<name>(?!SC\\b|Asociația|Asociaţia|Primăria|Primăriei|Casa|Banca|Tribunalul|Judecătoria|Curtea|Comuna|Comunei|Ministerul|Agenția|Direcția|Serviciul|Poliția|Parchetul|Universitatea|Spitalul)(?:\\p{Lu}[\\p{L}]+ \\p{Lu}[\\p{L}]+|\\p{Lu}[\\p{L}]+ \\p{Lu}\\.|\\p{Lu}[\\p{L}]+|\\p{Lu}\\.))(?=\\.)",
+    "flags": ""
+  },
+  {
+    "id": "handover-keys",
+    "pattern": "Dispune ca (?<name>(?!SC\\b|Asociația|Asociaţia|Primăria|Primăriei|Casa|Banca|Tribunalul|Judecătoria|Curtea|Comuna|Comunei|Ministerul|Agenția|Direcția|Serviciul|Poliția|Parchetul|Universitatea|Spitalul)(?:\\p{Lu}[\\p{L}]+ \\p{Lu}[\\p{L}]+|\\p{Lu}[\\p{L}]+ \\p{Lu}\\.|\\p{Lu}[\\p{L}]+|\\p{Lu}\\.)) să predea cheile",
+    "flags": ""
+  },
+  {
+    "id": "lot-party",
+    "pattern": "Atribuie bunul în lotul lui (?<name>(?!SC\\b|Asociația|Asociaţia|Primăria|Primăriei|Casa|Banca|Tribunalul|Judecătoria|Curtea|Comuna|Comunei|Ministerul|Agenția|Direcția|Serviciul|Poliția|Parchetul|Universitatea|Spitalul)(?:\\p{Lu}[\\p{L}]+ \\p{Lu}[\\p{L}]+|\\p{Lu}[\\p{L}]+ \\p{Lu}\\.|\\p{Lu}[\\p{L}]+|\\p{Lu}\\.))(?=\\.)",
+    "flags": ""
+  },
+  {
+    "id": "contradictoriu-party",
+    "pattern": "În contradictoriu cu (?<name>(?!SC\\b|Asociația|Asociaţia|Primăria|Primăriei|Casa|Banca|Tribunalul|Judecătoria|Curtea|Comuna|Comunei|Ministerul|Agenția|Direcția|Serviciul|Poliția|Parchetul|Universitatea|Spitalul)(?:\\p{Lu}[\\p{L}]+ \\p{Lu}[\\p{L}]+|\\p{Lu}[\\p{L}]+ \\p{Lu}\\.|\\p{Lu}[\\p{L}]+|\\p{Lu}\\.)), în calitatea",
+    "flags": ""
+  },
+  {
+    "id": "remove-party",
+    "pattern": "Scoate din cauză pe (?<name>(?!SC\\b|Asociația|Asociaţia|Primăria|Primăriei|Casa|Banca|Tribunalul|Judecătoria|Curtea|Comuna|Comunei|Ministerul|Agenția|Direcția|Serviciul|Poliția|Parchetul|Universitatea|Spitalul)(?:\\p{Lu}[\\p{L}]+ \\p{Lu}[\\p{L}]+|\\p{Lu}[\\p{L}]+ \\p{Lu}\\.|\\p{Lu}[\\p{L}]+|\\p{Lu}\\.))(?= \\(fostă)",
+    "flags": ""
+  },
+  {
+    "id": "former-name",
+    "pattern": "\\(fostă (?<name>(?!SC\\b|Asociația|Asociaţia|Primăria|Primăriei|Casa|Banca|Tribunalul|Judecătoria|Curtea|Comuna|Comunei|Ministerul|Agenția|Direcția|Serviciul|Poliția|Parchetul|Universitatea|Spitalul)(?:\\p{Lu}[\\p{L}]+ \\p{Lu}[\\p{L}]+|\\p{Lu}[\\p{L}]+ \\p{Lu}\\.|\\p{Lu}[\\p{L}]+|\\p{Lu}\\.))\\)",
+    "flags": ""
+  },
+  {
+    "id": "honorific-party",
+    "pattern": "d-n(?:a|ul) (?<name>(?!SC\\b|Asociația|Asociaţia|Primăria|Primăriei|Casa|Banca|Tribunalul|Judecătoria|Curtea|Comuna|Comunei|Ministerul|Agenția|Direcția|Serviciul|Poliția|Parchetul|Universitatea|Spitalul)(?:\\p{Lu}[\\p{L}]+ \\p{Lu}[\\p{L}]+|\\p{Lu}[\\p{L}]+ \\p{Lu}\\.|\\p{Lu}[\\p{L}]+|\\p{Lu}\\.))",
+    "flags": ""
+  },
+  {
+    "id": "named-person",
+    "pattern": "Numitul (?<name>(?!SC\\b|Asociația|Asociaţia|Primăria|Primăriei|Casa|Banca|Tribunalul|Judecătoria|Curtea|Comuna|Comunei|Ministerul|Agenția|Direcția|Serviciul|Poliția|Parchetul|Universitatea|Spitalul)(?:\\p{Lu}[\\p{L}]+ \\p{Lu}[\\p{L}]+|\\p{Lu}[\\p{L}]+ \\p{Lu}\\.|\\p{Lu}[\\p{L}]+|\\p{Lu}\\.)) va fi înştiinţat",
+    "flags": ""
+  },
+  {
+    "id": "authorized-sale-signer",
+    "pattern": "semnată de (?<name>(?!SC\\b|Asociația|Asociaţia|Primăria|Primăriei|Casa|Banca|Tribunalul|Judecătoria|Curtea|Comuna|Comunei|Ministerul|Agenția|Direcția|Serviciul|Poliția|Parchetul|Universitatea|Spitalul)(?:\\p{Lu}[\\p{L}]+ \\p{Lu}[\\p{L}]+|\\p{Lu}[\\p{L}]+ \\p{Lu}\\.|\\p{Lu}[\\p{L}]+|\\p{Lu}\\.)) în numele",
+    "flags": ""
+  },
+  {
+    "id": "divorce-name",
+    "pattern": "numele de „(?<name>\\p{Lu}[\\p{L}]+)”",
+    "flags": ""
+  },
+  {
+    "id": "parenthetical-person",
+    "pattern": "\\((?<name>(?!SC\\b|Asociația|Asociaţia|Primăria|Primăriei|Casa|Banca|Tribunalul|Judecătoria|Curtea|Comuna|Comunei|Ministerul|Agenția|Direcția|Serviciul|Poliția|Parchetul|Universitatea|Spitalul)(?:\\p{Lu}[\\p{L}]+ \\p{Lu}[\\p{L}]+|\\p{Lu}[\\p{L}]+ \\p{Lu}\\.|\\p{Lu}[\\p{L}]+|\\p{Lu}\\.))\\)",
+    "flags": ""
+  },
+  {
+    "id": "named-lower",
+    "pattern": "\\bnumit (?<name>(?!SC\\b|Asociația|Asociaţia|Primăria|Primăriei|Casa|Banca|Tribunalul|Judecătoria|Curtea|Comuna|Comunei|Ministerul|Agenția|Direcția|Serviciul|Poliția|Parchetul|Universitatea|Spitalul)(?:\\p{Lu}[\\p{L}]+ \\p{Lu}[\\p{L}]+|\\p{Lu}[\\p{L}]+ \\p{Lu}\\.|\\p{Lu}[\\p{L}]+|\\p{Lu}\\.))",
+    "flags": ""
+  }
+]

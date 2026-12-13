@@ -1,0 +1,90 @@
+{
+  "docs": 8000,
+  "holdoutDocs": 2000,
+  "before": {
+    "names": 896,
+    "removed": 0,
+    "recall": 0,
+    "clean": 1121,
+    "damaged": 46
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "flagged": 3661,
+      "snapHits": 3661,
+      "snapFalseAlarms": 0,
+      "snapMissed": 24,
+      "usage": {
+        "prompt_tokens": 786392,
+        "completion_tokens": 36977,
+        "total_tokens": 823369,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 34151
+        }
+      },
+      "seconds": 515,
+      "rules": 18,
+      "rejected": [],
+      "holdout": {
+        "names": 896,
+        "removed": 839,
+        "recall": 0.9363839285714286,
+        "clean": 1121,
+        "damaged": 0
+      }
+    },
+    {
+      "round": 2,
+      "flagged": 228,
+      "snapHits": 228,
+      "snapFalseAlarms": 0,
+      "snapMissed": 1,
+      "usage": {
+        "prompt_tokens": 778072,
+        "completion_tokens": 16987,
+        "total_tokens": 795059,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 13819
+        }
+      },
+      "seconds": 264,
+      "rules": 20,
+      "rejected": [],
+      "holdout": {
+        "names": 896,
+        "removed": 896,
+        "recall": 1,
+        "clean": 1121,
+        "damaged": 0
+      }
+    }
+  ],
+  "smallWindow": {
+    "docs": 300,
+    "usage": {
+      "prompt_tokens": 29694,
+      "completion_tokens": 18923,
+      "total_tokens": 48617,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 18003
+      }
+    },
+    "holdout": {
+      "names": 896,
+      "removed": 830,
+      "recall": 0.9263392857142857,
+      "clean": 1121,
+      "damaged": 12
+    }
+  }
+}
