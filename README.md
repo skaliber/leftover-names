@@ -4,6 +4,8 @@
 
 Built with [SubQ](https://subq.ai) Snap (decision model) and Savant (long-context model).
 
+![The loop and its results](docs/card.png)
+
 | On 2,000 rulings the models never saw | Names removed | Clean rulings damaged |
 |---|---|---|
 | Starting rule | 0 of 896 | 46 of 1,121 |
@@ -34,7 +36,7 @@ The starting rule in this repo also shows the opposite failure: it redacted inst
 ## The loop
 
 ```mermaid
-flowchart LR
+flowchart TD
     C[8,000 rulings] --> R[apply current rules]
     R --> S{{"SubQ Snap<br/>is a name still readable?<br/>one call per ruling"}}
     S --> P["one prompt, ~780k tokens<br/>every ruling + flag + current rules"]

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Menlo, monospace"><rect width="1600" height="900" fill="#0f1220"/>
+<path d="M0 0V900" stroke="#1a1f33"/>
+<path d="M80 0V900" stroke="#1a1f33"/>
+<path d="M160 0V900" stroke="#1a1f33"/>
+<path d="M240 0V900" stroke="#1a1f33"/>
+<path d="M320 0V900" stroke="#1a1f33"/>
+<path d="M400 0V900" stroke="#1a1f33"/>
+<path d="M480 0V900" stroke="#1a1f33"/>
+<path d="M560 0V900" stroke="#1a1f33"/>
+<path d="M640 0V900" stroke="#1a1f33"/>
+<path d="M720 0V900" stroke="#1a1f33"/>
+<path d="M800 0V900" stroke="#1a1f33"/>
+<path d="M880 0V900" stroke="#1a1f33"/>
+<path d="M960 0V900" stroke="#1a1f33"/>
+<path d="M1040 0V900" stroke="#1a1f33"/>
+<path d="M1120 0V900" stroke="#1a1f33"/>
+<path d="M1200 0V900" stroke="#1a1f33"/>
+<path d="M1280 0V900" stroke="#1a1f33"/>
+<path d="M1360 0V900" stroke="#1a1f33"/>
+<path d="M1440 0V900" stroke="#1a1f33"/>
+<path d="M1520 0V900" stroke="#1a1f33"/>
+<path d="M0 0H1600" stroke="#1a1f33"/>
+<path d="M0 80H1600" stroke="#1a1f33"/>
+<path d="M0 160H1600" stroke="#1a1f33"/>
+<path d="M0 240H1600" stroke="#1a1f33"/>
+<path d="M0 320H1600" stroke="#1a1f33"/>
+<path d="M0 400H1600" stroke="#1a1f33"/>
+<path d="M0 480H1600" stroke="#1a1f33"/>
+<path d="M0 560H1600" stroke="#1a1f33"/>
+<path d="M0 640H1600" stroke="#1a1f33"/>
+<path d="M0 720H1600" stroke="#1a1f33"/>
+<path d="M0 800H1600" stroke="#1a1f33"/>
+<path d="M0 880H1600" stroke="#1a1f33"/>
+<text x="60" y="85" font-size="40" fill="#e6e9f5" text-anchor="start">leftover-names</text>
+<text x="60" y="128" font-size="22" fill="#9aa3c7" text-anchor="start">find the names your redaction rules miss, then write the missing rules</text>
+<rect x="60" y="170" width="330" height="170" rx="10" fill="#1c2450" stroke="#5b6cc0" stroke-width="2"/>
+<text x="84" y="220" font-size="26" fill="#e6e9f5" text-anchor="start">rules</text>
+<text x="84" y="265" font-size="20" fill="#9aa3c7" text-anchor="start">redact 8,000</text>
+<text x="84" y="298" font-size="20" fill="#9aa3c7" text-anchor="start">court rulings</text>
+<rect x="443" y="170" width="330" height="170" rx="10" fill="#2e2616" stroke="#e0a84a" stroke-width="2"/>
+<text x="467" y="220" font-size="26" fill="#e6e9f5" text-anchor="start">SubQ Snap</text>
+<text x="467" y="265" font-size="20" fill="#9aa3c7" text-anchor="start">is a name still</text>
+<text x="467" y="298" font-size="20" fill="#9aa3c7" text-anchor="start">readable? every text</text>
+<rect x="826" y="170" width="330" height="170" rx="10" fill="#14301f" stroke="#4cae7a" stroke-width="2"/>
+<text x="850" y="220" font-size="26" fill="#e6e9f5" text-anchor="start">SubQ Savant</text>
+<text x="850" y="265" font-size="20" fill="#9aa3c7" text-anchor="start">all of it in one prompt</text>
+<text x="850" y="298" font-size="20" fill="#9aa3c7" text-anchor="start">~780k tokens</text>
+<rect x="1210" y="170" width="330" height="170" rx="10" fill="#1c2450" stroke="#5b6cc0" stroke-width="2"/>
+<text x="1234" y="220" font-size="26" fill="#e6e9f5" text-anchor="start">new rules</text>
+<text x="1234" y="265" font-size="20" fill="#9aa3c7" text-anchor="start">plain regex</text>
+<text x="1234" y="298" font-size="20" fill="#9aa3c7" text-anchor="start">you can read and diff</text>
+<path d="M394 255h42m-12 -10l12 10l-12 10" fill="none" stroke="#6f80d6" stroke-width="3"/>
+<path d="M777 255h42m-12 -10l12 10l-12 10" fill="none" stroke="#6f80d6" stroke-width="3"/>
+<path d="M1160 255h42m-12 -10l12 10l-12 10" fill="none" stroke="#6f80d6" stroke-width="3"/>
+<path d="M1375 340V385H225V346m-10 14l10-14l10 14" fill="none" stroke="#6f80d6" stroke-width="3" stroke-dasharray="8 8"/>
+<text x="800" y="415" font-size="20" fill="#9aa3c7" text-anchor="middle">next round</text>
+<text x="60" y="495" font-size="24" fill="#9aa3c7" text-anchor="start">2,000 unseen synthetic rulings</text>
+<text x="930" y="495" font-size="22" fill="#9aa3c7" text-anchor="end">names removed</text>
+<text x="1540" y="495" font-size="22" fill="#9aa3c7" text-anchor="end">clean rulings damaged</text>
+<path d="M60 520H1540" stroke="#2b3358"/>
+<text x="60" y="565" font-size="30" fill="#e6e9f5" text-anchor="start">starting rule</text>
+<text x="930" y="565" font-size="34" fill="#d9684a" text-anchor="end">0%</text>
+<text x="1540" y="565" font-size="34" fill="#d9684a" text-anchor="end">46</text>
+<path d="M60 590H1540" stroke="#2b3358"/>
+<text x="60" y="635" font-size="30" fill="#e6e9f5" text-anchor="start">Savant, small slice, 1 round</text>
+<text x="930" y="635" font-size="34" fill="#e0a84a" text-anchor="end">92.6%</text>
+<text x="1540" y="635" font-size="34" fill="#e0a84a" text-anchor="end">12</text>
+<path d="M60 660H1540" stroke="#2b3358"/>
+<text x="60" y="705" font-size="30" fill="#e6e9f5" text-anchor="start">Savant, everything, round 1</text>
+<text x="930" y="705" font-size="34" fill="#8fd0a8" text-anchor="end">93.6%</text>
+<text x="1540" y="705" font-size="34" fill="#8fd0a8" text-anchor="end">0</text>
+<path d="M60 730H1540" stroke="#2b3358"/>
+<text x="60" y="775" font-size="30" fill="#e6e9f5" text-anchor="start">Savant, everything, round 2</text>
+<text x="930" y="775" font-size="34" fill="#8fd0a8" text-anchor="end">100%</text>
+<text x="1540" y="775" font-size="34" fill="#8fd0a8" text-anchor="end">0</text>
+<text x="60" y="860" font-size="22" fill="#9aa3c7" text-anchor="start">dosarjust.ro · github.com/skaliber/leftover-names</text>
+</svg>
